@@ -4,7 +4,7 @@ A static malware scanner for Python packages that detects credential stealers, o
 
 Basic scanners look for suspicious text patterns (like `os.environ` or `requests.post`), which are easy to bypass by renaming variables or aliasing imports. Code X-Ray parses Python source files into an Abstract Syntax Tree (AST), strips identifier names to inspect the underlying code structure, scores risk with XGBoost, and uses SHAP to point out the exact lines and patterns behind each alert.
 
-![Live Scanner](assets/scanner.png)
+
 
 ## How It Works
 
@@ -20,7 +20,7 @@ Basic scanners look for suspicious text patterns (like `os.environ` or `requests
    - **Disguise Test:** Scrambles variable and import names on a sample script to compare a basic regex scanner against Code X-Ray side by side.
    - **Auto Checks:** Runs 6 verification scenarios covering benign code, hard-benign API/config code, malware, obfuscation, and malformed files.
 
-![Disguise Test](assets/disguise.png)
+
 
 ## Setup & Usage
 
