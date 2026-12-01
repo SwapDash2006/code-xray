@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+shap
+flask
+rich
+pytest
+gunicorn
